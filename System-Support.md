@@ -16,6 +16,7 @@ Training - in System support professionals provide training to users to help the
 
 Documentation - System support professionals document their activities and the configuration of computer systems, networks, and applications to ensure that they can be easily maintained and supported over time. This can involve creating user manuals, log books and system diagrams.
 
+Disaster recovery procedure - An example of a disaster recovery strategy is data backup, which helps businesses recover lost data after accidental deletion or a cyberattack such as ransomware. The goal of disaster recovery is to equip an organization with the tools and procedures to rapidly restore operations after a disruption. System support managers think of disasters as recurring events with four phases: Mitigation, Preparedness, Response, and Recovery.
 
 For the activities carried out in system support, system support professionals play a critical role in ensuring that computer systems, networks, and applications are running smoothly, securely, and efficiently. Their activities and expertise help to ensure that organizations can operate effectively and achieve their goals and run better and smoother as an organization.
 
